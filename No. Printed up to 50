@@ -1,0 +1,14 @@
+for i in range(1, 51):
+    print(i, "has", len(str(i)), "digits")
+total_digits = 0
+
+total_digits = 0
+
+for i in range(1, 51):
+    total_digits += len(str(i))
+
+print("Total digits from 1 to 50 =", total_digits)
+for i in range(1, 51):
+    digit_count = len(str(i))
+    if digit_count == 2:
+        print(i)
